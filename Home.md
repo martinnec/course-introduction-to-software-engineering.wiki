@@ -1,3 +1,3 @@
 Welcome to the ExploreLocal wiki!
 
-Are you interested in [[Analysis|analysis]]
+Are you interested in [[Analysis|analysis]]?
