@@ -1,0 +1,1 @@
+This page contains the analysis for the ExploreLocal.
