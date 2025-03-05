@@ -1,1 +1,1 @@
-# Welcome to the ExploreLocal wiki!
+Welcome to the ExploreLocal wiki!
