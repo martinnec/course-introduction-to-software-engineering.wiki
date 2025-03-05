@@ -17,10 +17,10 @@ See the [list of all use cases](https://github.com/martinnec/course-introduction
 
 ### Searching and Booking Activities
 
-![image](https://github.com/user-attachments/assets/48d2b88f-5bfd-4916-8b24-5d64b5d41909)
+![image](https://raw.githubusercontent.com/martinnec/course-introduction-to-software-engineering/refs/heads/main/documentation/uml/uml-usecase-01-searching-and-booking-activities.svg)
 
-![image](https://github.com/user-attachments/assets/c904620c-3cbb-47b6-8ae4-017239c15db3)
+![image](https://raw.githubusercontent.com/martinnec/course-introduction-to-software-engineering/refs/heads/main/documentation/uml/uml-usecase-02-searching-and-booking-activities-details.svg)
 
 ### Managing Bookings
 
-![image](https://github.com/user-attachments/assets/f923e55a-3624-4ece-96f3-f191d06c2898)
+![image](https://raw.githubusercontent.com/martinnec/course-introduction-to-software-engineering/refs/heads/main/documentation/uml/uml-usecase-03-managing-bookings.svg)
