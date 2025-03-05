@@ -17,7 +17,7 @@ See the [list of all use cases](https://github.com/martinnec/course-introduction
 
 ### Searching and Booking Activities
 
-![image](https://raw.githubusercontent.com/martinnec/course-introduction-to-software-engineering/refs/heads/main/documentation/uml/uml-usecase-01-searching-and-booking-activities.svg)
+![image](https://raw.githubusercontent.com/martinnec/course-introduction-to-software-engineering/refs/heads/main/documentation/uml/uml-usecase-01-searching-and-booking-activities.svg#elem_UC_MTI)
 
 _(see the [source](https://github.com/martinnec/course-introduction-to-software-engineering/blob/main/documentation/uml/uml-usecase-01-searching-and-booking-activities.plantuml))_
 
