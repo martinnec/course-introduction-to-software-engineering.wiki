@@ -51,7 +51,7 @@ A human being who is interested in tourism and traveling.
 
 ### Traveler
 
-A person who visits destinations and participates in activities offered by local guides.
+A person who visits destinations and actively participates in activities offered by local guides
 
 ### Local Guide
 
@@ -63,4 +63,8 @@ An experience that is offered and actively guided by a local guide, involving a 
 
 ### Location
 
+A place that is visited by travelers and is associated with specific activities offered and guided by local guides.
+
 ### Travel Itinerary
+
+A plan that is created by a traveler, specifying a structured schedule of locations they intend to visit during a trip.
