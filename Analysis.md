@@ -33,7 +33,34 @@ _(see the [source](https://github.com/martinnec/course-introduction-to-software-
 
 See the [list of use cases related to managing bookings](https://github.com/martinnec/course-introduction-to-software-engineering/issues?q=is%3Aopen+label%3A%22subdomain%3Abooking+management%22+label%3A%22use+case%22).
 
-
 ![image](https://raw.githubusercontent.com/martinnec/course-introduction-to-software-engineering/refs/heads/main/documentation/uml/uml-usecase-diagram-managing-bookings.svg)
 
 _(see the [source](https://github.com/martinnec/course-introduction-to-software-engineering/blob/main/documentation/uml/uml-usecase-diagram-managing-bookings.plantuml))_
+
+# Domain Model
+
+![image](https://raw.githubusercontent.com/martinnec/course-introduction-to-software-engineering/refs/heads/main/documentation/uml/uml-class-diagram.svg)
+
+_(see the [source](https://github.com/martinnec/course-introduction-to-software-engineering/blob/main/documentation/uml/uml-class-diagram.plantuml))_
+
+## Classes
+
+### Person
+
+A human being who is interested in tourism and traveling.
+
+### Traveler
+
+A person who visits destinations and participates in activities offered by local guides.
+
+### Local Guide
+
+A person who offers and leads activities, sharing local expertise and knowledge with travelers.
+
+### Activity
+
+An experience that is offered and actively guided by a local guide, involving a specific location, duration, and planned interactions for travelers.
+
+### Location
+
+### Travel Itinerary
