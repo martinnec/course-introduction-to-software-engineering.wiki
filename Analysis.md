@@ -67,4 +67,12 @@ A place that is visited by travelers and is associated with specific activities 
 
 ### Travel Itinerary
 
-A plan that is created by a traveler, specifying a structured schedule of locations they intend to visit during a trip.
+A plan that is created by a traveler, specifying a schedule of location visits structured into consecutive time slots.
+
+### Activity Booking
+
+A confirmed commitment by a traveler to participate in a specific activity on a scheduled date and with a booked local guide.
+
+### Time Slot
+
+A scheduled period that specifies a planned arrival to and departure from a location within a travel itinerary.
