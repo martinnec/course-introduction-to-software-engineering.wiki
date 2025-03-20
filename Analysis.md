@@ -31,6 +31,9 @@ _(see the [source](https://github.com/martinnec/course-introduction-to-software-
 
 ### Managing Bookings
 
+See the [list of use cases related to managing bookings](https://github.com/martinnec/course-introduction-to-software-engineering/issues?q=is%3Aopen+label%3A%22subdomain%3Abooking+management%22+label%3A%22use+case%22).
+
+
 ![image](https://raw.githubusercontent.com/martinnec/course-introduction-to-software-engineering/refs/heads/main/documentation/uml/uml-usecase-diagram-managing-bookings.svg)
 
 _(see the [source](https://github.com/martinnec/course-introduction-to-software-engineering/blob/main/documentation/uml/uml-usecase-diagram-managing-bookings.plantuml))_
