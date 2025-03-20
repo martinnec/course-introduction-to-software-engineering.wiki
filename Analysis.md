@@ -51,7 +51,7 @@ A human being who is interested in tourism and traveling.
 
 ### Traveler
 
-A person who visits destinations and actively participates in activities offered by local guides
+A person who visits destinations and actively participates in activities offered by local guides.
 
 ### Local Guide
 
