@@ -17,16 +17,16 @@ See the [list of all use cases](https://github.com/martinnec/course-introduction
 
 ### Searching and Booking Activities
 
-![image](https://raw.githubusercontent.com/martinnec/course-introduction-to-software-engineering/refs/heads/main/documentation/uml/uml-usecase-01-searching-and-booking-activities.svg)
+![image](https://raw.githubusercontent.com/martinnec/course-introduction-to-software-engineering/refs/heads/main/documentation/uml/uml-usecase-diagram-searching-and-booking-activities.svg)
 
-_(see the [source](https://github.com/martinnec/course-introduction-to-software-engineering/blob/main/documentation/uml/uml-usecase-01-searching-and-booking-activities.plantuml))_
+_(see the [source](https://github.com/martinnec/course-introduction-to-software-engineering/blob/main/documentation/uml/uml-usecase-diagram-searching-and-booking-activities.plantuml))_
 
-![image](https://raw.githubusercontent.com/martinnec/course-introduction-to-software-engineering/refs/heads/main/documentation/uml/uml-usecase-02-searching-and-booking-activities-details.svg)
+![image](https://raw.githubusercontent.com/martinnec/course-introduction-to-software-engineering/refs/heads/main/documentation/uml/uml-usecase-diagram-searching-and-booking-activities-details.svg)
 
-_(see the [source](https://github.com/martinnec/course-introduction-to-software-engineering/blob/main/documentation/uml/uml-usecase-02-searching-and-booking-activities-details.plantuml))_
+_(see the [source](https://github.com/martinnec/course-introduction-to-software-engineering/blob/main/documentation/uml/uml-usecase-diagram-searching-and-booking-activities-details.plantuml))_
 
 ### Managing Bookings
 
-![image](https://raw.githubusercontent.com/martinnec/course-introduction-to-software-engineering/refs/heads/main/documentation/uml/uml-usecase-03-managing-bookings.svg)
+![image](https://raw.githubusercontent.com/martinnec/course-introduction-to-software-engineering/refs/heads/main/documentation/uml/uml-usecase-diagram-managing-bookings.svg)
 
-_(see the [source](https://github.com/martinnec/course-introduction-to-software-engineering/blob/main/documentation/uml/uml-usecase-03-managing-bookings.plantuml))_
+_(see the [source](https://github.com/martinnec/course-introduction-to-software-engineering/blob/main/documentation/uml/uml-usecase-diagram-managing-bookings.plantuml))_
