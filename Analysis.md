@@ -17,6 +17,10 @@ See the [list of all use cases](https://github.com/martinnec/course-introduction
 
 ### Searching and Booking Activities
 
+See the [list of use cases related to searching activities](https://github.com/martinnec/course-introduction-to-software-engineering/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22subdomain%3Aactivity%20searching%22%20label%3A%22use%20case%22).
+
+See the [list of use cases related to booking activities](https://github.com/martinnec/course-introduction-to-software-engineering/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22subdomain%3Aactivity%20bookings%22%20label%3A%22use%20case%22%20)
+
 ![image](https://raw.githubusercontent.com/martinnec/course-introduction-to-software-engineering/refs/heads/main/documentation/uml/uml-usecase-diagram-searching-and-booking-activities.svg)
 
 _(see the [source](https://github.com/martinnec/course-introduction-to-software-engineering/blob/main/documentation/uml/uml-usecase-diagram-searching-and-booking-activities.plantuml))_
